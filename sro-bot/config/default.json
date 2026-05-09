@@ -1,0 +1,27 @@
+{
+  "server": {
+    "name": "TRSRO",
+    "host": "95.173.208.164",
+    "port": 15779,
+    "version": "1.8.8",
+    "locale": "TR",
+    "securityVersion": 3
+  },
+  "account": {
+    "username": "",
+    "password": ""
+  },
+  "character": {
+    "name": "",
+    "autoLogin": true
+  },
+  "bot": {
+    "autoPotionHP": 80,
+    "autoPotionMP": 80,
+    "pickupGold": true,
+    "minGoldAmount": 100,
+    "enablePickup": true,
+    "whitelist": [],
+    "blacklist": []
+  }
+}

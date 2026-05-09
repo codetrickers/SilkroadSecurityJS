@@ -1,0 +1,41 @@
+{
+  "name": "sro-bot",
+  "version": "1.0.0",
+  "description": "TRSRO Clientless Bot Framework - Node.js based Silkroad Online automation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:bot": "node index-with-bot.js",
+    "test": "node -c index.js && node -c src/*.js"
+  },
+  "keywords": [
+    "silkroad",
+    "bot",
+    "clientless",
+    "trsro",
+    "automation",
+    "mmo",
+    "game-bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "dependencies": {
+    "silkroad-security": "^0.0.7"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "os": [
+    "win32",
+    "linux",
+    "darwin"
+  ]
+}
